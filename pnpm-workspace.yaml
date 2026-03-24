@@ -1,0 +1,5 @@
+packages:
+  - "packages/*"
+allowBuilds:
+  esbuild: true
+  youtube-dl-exec: true
